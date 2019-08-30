@@ -8,7 +8,7 @@ Even after a product is developed, it is important to package the products to en
                      
 Chocolate is one of the most popular foodstuffs in the world. To ensure the longevity and to fulfill the objectives mentioned above wrapping is an important step. The chocolate industry uses different types of wrapping styles executed by machines specifically designed for the purpose, and machine designs haven’t changed much in the last 40-50 years.
 
-##Types of machines used for chocolate wrapping:
+## Types of machines used for chocolate wrapping:
 
 ### 1.SIG CK machine:
 Working: Chocolate bars enter on a belt feed, the yellow labels from the lower front, and a foil is fed from a roll under each label, just before it’s dragged towards the back of the machine to cover the bar.
