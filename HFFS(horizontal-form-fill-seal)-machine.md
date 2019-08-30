@@ -11,8 +11,8 @@ the rate of the machine varies with accordance to the power of the machine
 plastic-coated chassis is used that consists of a stand that holds two motors fixed in place,side panels and upper plates.metals parts that are used in VR-8 master have the ability to trap the heat and are painted with eco-friendaly one. VR-8 master are easy washable.stainless steel or food garde materials are used in this machine.
 
 # parts used in RGD VR-8 master flow wrapper  
-    (1)in feed conveyor
-    (2)spool holder
+     (1)in feed conveyor
+     (2)spool holder
      (3)seal wheel
      (4)head cutter
 # In Feed Conveyor
