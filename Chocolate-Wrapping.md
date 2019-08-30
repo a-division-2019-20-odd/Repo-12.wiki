@@ -1,3 +1,5 @@
+# 
+***
 ## Introduction
 
 Even after a product is developed, it is important to package the products to ensure the longevity of the product and reduce the chances of spoilage or containment. Packaging consists of all the activities of designing and producing the container or wrapper for a product.
@@ -41,3 +43,4 @@ Special advantages:
 
                                                  Fig.3 LTM_DUO
 
+## Components required to make a chocolate wrapping machine:
