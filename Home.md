@@ -13,4 +13,4 @@ Chocolate is one of the most popular foodstuffs in the world. To ensure the long
 ### 1.SIG CK machine:
 Working: Chocolate bars enter on a belt feed, the yellow labels from the lower front, and a foil is fed from a roll under each label, just before it’s dragged towards the back of the machine to cover the bar.
 The machine is capable of 800 packs/minute of decent sized bar.[1]
-
+![Fig.1 SIG CK Machine](https://i.ytimg.com/vi/zwv_Mvkgrfs/hqdefault.jpg)
