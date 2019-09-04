@@ -42,3 +42,44 @@ Special advantages:
 ![LTM-DUO](https://www.loeschpack.com/uploads/pics/fold-wrapping-machine-ltm-duo-reflection-main.jpg)
 
                                                 Fig.3 LTM_DUO
+### 4.HFFS (horizontal form fill seal) machine:
+
+(HFFS can also be said as flow wrapping machine is a traditional method of creating an external cover for chocolate for its own safety,decoration,advertisement etc. heat is the key source to pack the chocolate, heat is applied at the end and middle to seal it. other than chocolate wrapping flow wrap is used for many other item like bakery products etc. the rate of the machine varies with accordance to the power of the machine
+
+### RGD VR-8 Master flow wrapper
+ 
+plastic-coated chassis is used that consists of a stand that holds two motors fixed in place,side panels and upper plates.metals parts that are used in VR-8 master have the ability to trap the heat and are painted with eco-friendaly one. VR-8 master are easy washable.stainless steel or food garde materials are used in this machine.
+
+Parts used in RGD VR-8 master flow wrapper
+ 1. in feed conveyor
+ 1.  spool holder
+ 1.  seal wheel
+ 1.  head cutter
+
+### In Feed Conveyor
+ 
+it is a common piece of mechanical handling equipment that moves materials from one place to another place. it is 6.5feet in its length in master flow wrapper.it is made up of stain less steel in case of master flow wrapper.
+
+### spoon holder
+ a small cylindrical piece of wood or other material on which yarn is wound in spinning for use in weaving.the spool holder is self-centering and allows for easy film spool replacement.it is fully adjustable in VR-8 master flow machine.the clutch plate increases pressure as the film roll is consumed.
+
+### Seal Wheel
+ seal wheel is mainly designed to keep the bearings properly lubricate and free of debris,dirt and other materials from the bearings.there are three pairs of stainless sealing wheels in VR-8 master.there is an electrical resistance system helps to avoid burning of the film.for easy maintenance greasing points are centralized.there are also automatic double spool holders to add on option if a label applicator is not installed .
+
+### Head Cutter
+ often used as cutting / cutter head for short, is the leading edge of a boring machine and is driven by a electric motor that makes it rotate.it is also made of stainless steel resistances with a protective coating.it is easy to use in case of VR-8 master as it is controlled automatically .greasing points are centralized for easy use.
+
+Commonly used flow wrap films
+
+ 1. standard BOPP type polypropylene
+1. micro-perforated 
+1. macro-perforated 
+1. heat-weldable paper 
+1. aluminium 
+1. combination film
+
+### Reference
+https://craw fordpackaging.com
+
+
+
