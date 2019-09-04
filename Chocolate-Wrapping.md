@@ -87,8 +87,11 @@ Commonly used flow wrap films
 
 
 | Components | Mechanism | Reference |
-|----------|--------|-------|
+|----------|-------|-----------|
 | Pulleys | A pulley is a wheel with a groove along its edge, that holds a rope or cable. They reduce the amount of force needed to lift the load | https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Pulley |
 | Gears |  A gear is a wheel with teeth on it. You can connect gears together so that as one gear turns, it turns the other gears as the teeth push on the teeth of other gears. When one gear is turned all gears turn | https://www.google.com/search?client=ms-android-xiaomi-rev1&ei=SpdrXY_BAtv7rQG4oLagBw&q=gears+working&oq=gears+working&gs_l=mobile-gws-wiz-serp.12..0i7i30l8.2627.5839..13136...0.1..0.284.1814.0j6j3......0....1.........0i71j0i67j0.L6gbMfxG1To |
 | Shaft clamps | As the handle is turned down, it pushes the locking block toward the shaft for clamping. When the handle is released, the flat spring allows the locking block to be returned to the original position | https://www.imao.biz/en/products/quick-shaft-clamp-en.html |
 | Belts | Belts are looped over pulleys and may have a twist between the pulleys and are used as a source of motion, to transmit power efficiently | https://en.wikipedia.org/wiki/Belt_(mechanical) |
+| Junction box | An electrical junction box is an enclosure housing electrical connection, to protect the connections and provide a safety barrier | https://en.wikipedia.org/wiki/Junction_box |
+| Aluminium hinge | A hinge is a mechanical bearing that connects two solid objects, typically allowing only a limited angle of rotation between them | https://en.wikipedia.org/wiki/Hinge |
+| Lever arm | A lever is a simple machine consisting of a beam or rigid rod pivoted at a fixed hinge | https://en.wikipedia.org/wiki/Lever |
