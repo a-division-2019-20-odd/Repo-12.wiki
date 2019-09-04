@@ -41,7 +41,7 @@ Special advantages:
 
 ![LTM-DUO](https://www.loeschpack.com/uploads/pics/fold-wrapping-machine-ltm-duo-reflection-main.jpg)
 
-                                                Fig.3 LTM_DUO
+                                               Fig.3 LTM_DUO
 ### 4.HFFS (horizontal form fill seal) machine:
 
 (HFFS can also be said as flow wrapping machine is a traditional method of creating an external cover for chocolate for its own safety,decoration,advertisement etc. heat is the key source to pack the chocolate, heat is applied at the end and middle to seal it. other than chocolate wrapping flow wrap is used for many other item like bakery products etc. the rate of the machine varies with accordance to the power of the machine
@@ -78,8 +78,17 @@ Commonly used flow wrap films
 1. aluminium 
 1. combination film
 
-### Reference
-https://craw fordpackaging.com
+## Components required to make a chocolate wrapping machine:
 
 
 
+***
+
+
+
+| Components | Mechanism | Reference |
+|----------|--------|-------|
+| Pulleys | A pulley is a wheel with a groove along its edge, that holds a rope or cable. They reduce the amount of force needed to lift the load | https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Pulley |
+| Gears |  A gear is a wheel with teeth on it. You can connect gears together so that as one gear turns, it turns the other gears as the teeth push on the teeth of other gears. When one gear is turned all gears turn | https://www.google.com/search?client=ms-android-xiaomi-rev1&ei=SpdrXY_BAtv7rQG4oLagBw&q=gears+working&oq=gears+working&gs_l=mobile-gws-wiz-serp.12..0i7i30l8.2627.5839..13136...0.1..0.284.1814.0j6j3......0....1.........0i71j0i67j0.L6gbMfxG1To |
+| Shaft clamps | As the handle is turned down, it pushes the locking block toward the shaft for clamping. When the handle is released, the flat spring allows the locking block to be returned to the original position | https://www.imao.biz/en/products/quick-shaft-clamp-en.html |
+| Belts | Belts are looped over pulleys and may have a twist between the pulleys and are used as a source of motion, to transmit power efficiently | https://en.wikipedia.org/wiki/Belt_(mechanical) |
