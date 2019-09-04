@@ -96,3 +96,19 @@ Commonly used flow wrap films
 | 5 | Junction box | An electrical junction box is an enclosure housing electrical connection, to protect the connections and provide a safety barrier | https://en.wikipedia.org/wiki/Junction_box |
 | 6 | Aluminium hinge | A hinge is a mechanical bearing that connects two solid objects, typically allowing only a limited angle of rotation between them | https://en.wikipedia.org/wiki/Hinge |
 | 7 | Lever arm | A lever is a simple machine consisting of a beam or rigid rod pivoted at a fixed hinge | https://en.wikipedia.org/wiki/Lever |
+
+## Cost Estimation:
+
+
+
+***
+
+| Components | Estimated cost |
+|-----|-----|
+| Pulleys | Rs.500 |
+| Gears | Rs.400 |
+| Shaft clamps | Rs.400 |
+| Belts | Rs.500 |
+| Junction Box | Rs.550 |
+| Aluminium Hinge | Rs.150 |
+| Lever arm | Rs.500 | 
