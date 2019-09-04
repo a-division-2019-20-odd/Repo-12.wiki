@@ -43,4 +43,5 @@ Special advantages:
 
                                                  Fig.3 LTM_DUO
 
+
 ## Components required to make a chocolate wrapping machine:
