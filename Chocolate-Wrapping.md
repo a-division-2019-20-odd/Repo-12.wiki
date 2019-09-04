@@ -95,7 +95,7 @@ Commonly used flow wrap films
 | 4 | Belts | Belts are looped over pulleys and may have a twist between the pulleys and are used as a source of motion, to transmit power efficiently | https://en.wikipedia.org/wiki/Belt_(mechanical) |
 | 5 | Junction box | An electrical junction box is an enclosure housing electrical connection, to protect the connections and provide a safety barrier | https://en.wikipedia.org/wiki/Junction_box |
 | 6 | Aluminium hinge | A hinge is a mechanical bearing that connects two solid objects, typically allowing only a limited angle of rotation between them | https://en.wikipedia.org/wiki/Hinge |
-| 7 | Lever arm | A lever is a simple machine consisting of a beam or rigid rod pivoted at a fixed hinge | https://en.wikipedia.org/wiki/Lever |
+| 7 | Lever arm | A lever is a simple machine consisting of a beam or rigid rod pivoted at a fixed hinge | https://en.wikipedia.org/wiki/Lever |[4]
 
 ## Cost Estimation:
 
@@ -113,3 +113,13 @@ Commonly used flow wrap films
 | Aluminium Hinge | Rs.150 |
 | Lever arm | Rs.500 | 
 | Total |  Rs.3000 |
+
+## References:
+
+	* YouTube
+* 	[1]. https://youtu.be/zwv_Mvkgrfs
+* 	[2]. http:/m.bafupackaging.com/m/pro.aspx?id=17
+* 	[3]. www.loeschpack.com
+* 	[4]. https://ideaexchange.uakron.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1533&context=honors_research_projects
+* 	www.google.com
+* 	https://craw fordpackaging.com
