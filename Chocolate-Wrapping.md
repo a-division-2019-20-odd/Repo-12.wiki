@@ -28,7 +28,7 @@ Function:
 
 ![FWM1200 high speed candy wrapping machine](https://i.pinimg.com/originals/34/ba/d6/34bad6954db5ec0018759f3165e29cd7.jpg)
 
-                                     Fig.2 FWM1200 High Speed Candy Wrapping Machine
+                                   Fig.2 FWM1200 High Speed Candy Wrapping Machine
 
 
 ### 3. Chocolate bar foil wrapping machine:
@@ -41,7 +41,7 @@ Special advantages:
 
 ![LTM-DUO](https://www.loeschpack.com/uploads/pics/fold-wrapping-machine-ltm-duo-reflection-main.jpg)
 
-                                               Fig.3 LTM_DUO
+                                                Fig.3 LTM_DUO
 
 ### 4.HFFS (horizontal form fill seal) machine:
 
