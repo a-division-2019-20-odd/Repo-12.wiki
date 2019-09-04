@@ -112,3 +112,4 @@ Commonly used flow wrap films
 | Junction Box | Rs.550 |
 | Aluminium Hinge | Rs.150 |
 | Lever arm | Rs.500 | 
+| Total |  Rs.3000 |
