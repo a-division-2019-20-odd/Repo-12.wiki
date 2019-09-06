@@ -32,6 +32,6 @@ Design a hygiene and automatic chocolate wrapping machine with approximately 2-4
 
 # functions
 
-1.machine should start working at once 
-1.adjustable speed
+1. machine should start working at once 
+1. adjustable speed
 1.
