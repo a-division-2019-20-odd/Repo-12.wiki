@@ -17,18 +17,18 @@ Working: Chocolate bars enter on a belt feed, the yellow labels from the lower f
 The machine is capable of 800 packs/minute of decent sized bar.[1]
 ![Fig.1 SIG CK Machine](https://i.ytimg.com/vi/zwv_Mvkgrfs/hqdefault.jpg)
                          
-                        Fig.1 SIG CK Machine
+                        Fig.1 SIG CK Machine[2]
 
 ### 2. Flow wrap chocolate packaging machine:
 Function:
 * 	Using computer controller system, various sizes of packaging can be adjusted quickly and easily.
 * 	High speed automatic splice.
 * 	Mechanical failure automatic alarm display and easy maintenance.
-* 	Excellent packaging and sealing quality with 1200 candies /min. [2]
+* 	Excellent packaging and sealing quality with 1200 candies /min. [3]
 
 ![FWM1200 high speed candy wrapping machine](https://i.pinimg.com/originals/34/ba/d6/34bad6954db5ec0018759f3165e29cd7.jpg)
 
-                                   Fig.2 FWM1200 High Speed Candy Wrapping Machine
+                                   Fig.2 FWM1200 High Speed Candy Wrapping Machine[4]
 
 
 ### 3. Chocolate bar foil wrapping machine:
@@ -37,11 +37,11 @@ Special advantages:
 * Use of bio polymer packaging film possible.
 * 	Superior product protection and highest output.
 * 	High speeds of up to 215 chocolate bars/min, with high efficiency.
-* 	For packaging all chocolate bar formats of small chocolate bars (20g to 50g), standard sizes (90g to 150g) and large chocolate bar formats (200g to 300g). [3]
+* 	For packaging all chocolate bar formats of small chocolate bars (20g to 50g), standard sizes (90g to 150g) and large chocolate bar formats (200g to 300g). [5]
 
 ![LTM-DUO](https://www.loeschpack.com/uploads/pics/fold-wrapping-machine-ltm-duo-reflection-main.jpg)
 
-                                                Fig.3 LTM_DUO
+                                                Fig.3 LTM_DUO[6]
 
 ### 4.HFFS (horizontal form fill seal) machine:
 
@@ -77,7 +77,7 @@ Commonly used flow wrap films
 1. Macro-perforated 
 1. Heat-weldable paper 
 1. Aluminium 
-1. Combination film[5]
+1. Combination film[7]
 
 ## Components required to make a chocolate wrapping machine:
 
@@ -95,7 +95,7 @@ Commonly used flow wrap films
 | 4 | Belts | Belts are looped over pulleys and may have a twist between the pulleys and are used as a source of motion, to transmit power efficiently | https://en.wikipedia.org/wiki/Belt_(mechanical) |
 | 5 | Junction box | An electrical junction box is an enclosure housing electrical connection, to protect the connections and provide a safety barrier | https://en.wikipedia.org/wiki/Junction_box |
 | 6 | Aluminium hinge | A hinge is a mechanical bearing that connects two solid objects, typically allowing only a limited angle of rotation between them | https://en.wikipedia.org/wiki/Hinge |
-| 7 | Lever arm | A lever is a simple machine consisting of a beam or rigid rod pivoted at a fixed hinge | https://en.wikipedia.org/wiki/Lever |[4]
+| 7 | Lever arm | A lever is a simple machine consisting of a beam or rigid rod pivoted at a fixed hinge | https://en.wikipedia.org/wiki/Lever |[8]
 
 ## Cost Estimation:
 
@@ -112,14 +112,14 @@ Commonly used flow wrap films
 | Junction Box | Rs.550 |
 | Aluminium Hinge | Rs.150 |
 | Lever arm | Rs.500 | 
-| Total |  Rs.3000 |
+| Total |  Rs.3000 |[8]
 
 ## References:
 
 	* YouTube
 * 	[1]. https://youtu.be/zwv_Mvkgrfs
-* 	[2]. http:/m.bafupackaging.com/m/pro.aspx?id=17
-* 	[3]. www.loeschpack.com
-* 	[4]. https://ideaexchange.uakron.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1533&context=honors_research_projects
+* 	[3]. http:/m.bafupackaging.com/m/pro.aspx?id=17
+* 	[5]. www.loeschpack.com
+* 	[8]. https://ideaexchange.uakron.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1533&context=honors_research_projects
 * 	www.google.com
-* 	[5]. https://crawfordpackaging.com
+* 	[7]. https://crawfordpackaging.com
