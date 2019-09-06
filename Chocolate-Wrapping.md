@@ -77,7 +77,7 @@ Commonly used flow wrap films
 1. Macro-perforated 
 1. Heat-weldable paper 
 1. Aluminium 
-1. Combination film
+1. Combination film[5]
 
 ## Components required to make a chocolate wrapping machine:
 
@@ -122,4 +122,4 @@ Commonly used flow wrap films
 * 	[3]. www.loeschpack.com
 * 	[4]. https://ideaexchange.uakron.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1533&context=honors_research_projects
 * 	www.google.com
-* 	https://craw fordpackaging.com
+* 	[5]. https://crawfordpackaging.com
