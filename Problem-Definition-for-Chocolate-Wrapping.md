@@ -15,4 +15,23 @@
 1. Automaticity
 1. Portability
 
+### problem definition for version 1.1
 
+Design a hygiene and automatic chocolate wrapping machine which is user friendly and also it should be portable.
+
+# constraints
+
+1. 2-4 feet machine
+1. Rs.4000
+1. electrical power supply
+1. 10-7 cm chocolate 
+   
+### problem definition for version 1.2
+
+Design a hygiene and automatic chocolate wrapping machine with approximately 2-4 feet in its size ,which should not exceed more than 4000 in its cost,the machine should be user friendly and should work on electrical power only.machine should be portable and it should handle chocolate size of range 10-7 cm.
+
+# functions
+
+1.machine should start working at once 
+1.adjustable speed
+1.
