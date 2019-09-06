@@ -26,12 +26,12 @@ Design a hygiene and automatic chocolate wrapping machine which is user friendly
 1. Electrical Power Supply
 1. 10-7 cm Chocolate 
    
-### problem definition for version 1.2
+### Problem definition for version 1.2
 
-Design a hygiene and automatic chocolate wrapping machine with approximately 2-4 feet in its size ,which should not exceed more than 4000 in its cost,the machine should be user friendly and should work on electrical power only.machine should be portable and it should handle chocolate size of range 10-7 cm.
+Design a hygiene and automatic chocolate wrapping machine with approximately 2-4 feet in its size, which should not exceed more than 4000 in its cost, the machine should be user friendly and should work on electrical power only. Machine should be portable and it should handle chocolate size of range 10-7 cm.
 
-# functions
+# Functions
 
-1. machine should start working at once 
-1. adjustable speed
+1. Machine should start working at once 
+1. Adjustable speed
 1.
