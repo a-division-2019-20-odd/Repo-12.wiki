@@ -61,7 +61,7 @@ Parts used in RGD VR-8 master flow wrapper
  
 It is a common piece of mechanical handling equipment that moves materials from one place to another place. It is 6.5feet in its length in master flow wrapper.It is made up of stain less steel in case of master flow wrapper.
 
-### spoon holder
+### Spoon holder
  A small cylindrical piece of wood or other material on which yarn is wound in spinning for use in weaving.The spool holder is self-centering and allows for easy film spool replacement.It is fully adjustable in VR-8 master flow machine.The clutch plate increases pressure as the film roll is consumed.
 
 ### Seal Wheel
