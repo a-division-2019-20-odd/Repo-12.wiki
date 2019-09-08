@@ -34,7 +34,7 @@ Design a hygiene and automatic chocolate wrapping machine with approximately 2-4
 
 1. Machine should start working at once 
 1. Adjustable speed
-1. Easy removable and cleanable parts
+1. Easily removable and cleanable parts
 
 ### Problem definition for version 1.3
 
