@@ -1,4 +1,10 @@
 # Objectives:
+1. Hygiene
+1. Automaticity
+1. User friendly
+1. Portability
+
+## Pair-wise Comparison Chart:
 
 
 ***
