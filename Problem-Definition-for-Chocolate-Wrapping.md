@@ -23,7 +23,7 @@
 
 ### Problem definition for version 1.1
 
-Design a hygiene and automatic chocolate wrapping machine which is user friendly and also it should be portable.
+Design a hygienic and automatic chocolate wrapping machine which is user friendly and also it should be portable.
 
 # Constraints
 
