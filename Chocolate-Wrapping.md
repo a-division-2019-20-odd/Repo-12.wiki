@@ -79,7 +79,7 @@ Commonly used flow wrap films
 1. Aluminium 
 1. Combination film[7]
 
-## Components required to make a chocolate wrapping machine:
+## Components required to make a chocolate wrapping machine[8]:
 
 
 
@@ -117,16 +117,13 @@ Commonly used flow wrap films
 ## References:
 
 	* YouTube
-* 	[1]. https://youtu.be/zwv_Mvkgrfs
-*       [2].
-https://images.app.goo.gl/QWDj1zewaBc6nxSdA
-* 	[3]. http:/m.bafupackaging.com/m/pro.aspx?id=17
-*       [4].
-https://images.app.goo.gl/1Ay1Ya97XdKU6CsM6
-* 	[5]. www.loeschpack.com
-*       [6].
-https://images.app.goo.gl/ifrw9JnHejCj7zFG8
-*       [7].
-* 	[8]. https://ideaexchange.uakron.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1533&context=honors_research_projects
-* 	www.google.com
-* 	[7]. https://crawfordpackaging.com
+* [1]. https://youtu.be/zwv_Mvkgrfs  
+* [2].https://images.app.goo.gl/QWDj1zewaBc6nxSdA
+* [3]. https:/m.bafupackaging.com/m/pro.aspx?id=17  
+* [4].https://images.app.goo.gl/1Ay1Ya97XdKU6CsM6
+* [5]. www.loeschpack.com 
+* [6].https://images.app.goo.gl/ifrw9JnHejCj7zFG8
+* [7]. https://crawfordpackaging.com8]. 
+* [8]https://ideaexchange.uakron.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1533&context=honors_research_projects
+* www.google.com
+
