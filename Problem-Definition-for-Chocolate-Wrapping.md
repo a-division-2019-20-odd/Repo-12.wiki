@@ -1,13 +1,13 @@
 # Question and Answers:
 
 1. Machine should be automatic or manual one?
-Ans- Automatic
+Ans- Semi-Automatic
 
 1. You wish to have it portable or fixed?
 Ans- Portable
 
 1. What should be the dimensions of the machine?
-Ans- 2*4 feet
+Ans- 2*4*2 feet
 
 1. What should be the cost of machine?
 Ans- Should not exceed Rs 4000
@@ -16,13 +16,13 @@ Ans- Should not exceed Rs 4000
 Ans- Electric power supply
 
 1. What should be the size of the chocolates to be wrapped?
-Ans- 10-7 cm
+Ans- 4*10 cm (breadth*length)
 
 1. The speed of wrapping should be fixed or adjustable?
 Ans- Adjustable
 
-1. Machine should start at once or all parts require switching on?
-Ans- Start working at once
+1. How do you want to indicate the shortage of material?
+Ans- LED Blink
 
 1. What extra features do you require?
 Ans- Easily removable and cleanable parts, user friendly and hygienic.
@@ -52,25 +52,25 @@ Ans- Easily removable and cleanable parts, user friendly and hygienic.
 
 ### Problem definition for version 1.1
 
-Design a hygienic and automatic chocolate wrapping machine which is user friendly and also it should be portable.
+Design a hygienic and semi-automatic chocolate wrapping machine which is user friendly and also it should be portable.
 
 # Constraints
 
-1. 2×4 Feet Machine
+1. 2*4*2 Feet Machine
 1. Not exceed Rs 4000 cost
 1. Electrical Power Supply
-1. 10-7 cm Chocolate size
+1. 4*10 cm(breadth*length) Chocolate size
    
 ### Problem definition for version 1.2
 
-Design a hygienic and automatic chocolate wrapping machine with approximately 2×4 feet in its size, which should not exceed more than 4000 Rs in its cost, the machine should be user friendly and should work on electrical power only. Machine should be portable and it should handle chocolate size of range 10-7 cm.
+Design a hygienic and semi-automatic chocolate wrapping machine with approximately 2*4*2 feet in its size, which should not exceed more than 4000 Rs in its cost, the machine should be user friendly and should work on electrical power only. Machine should be portable and it should handle chocolate size of range 4*10 cm(breadth*length).
 
 # Functions
 
-1. Machine should start working at once 
-1. Adjustable speed
+1. LED indication of shortage of materials.  
+1. Adjustable speed (Low-1 chocolate/min, Medium-2 chocolates/min, High-3 chocolates/min)
 1. Easily removable and cleanable parts
 
 ### Problem definition for version 1.3
 
-Design a hygienic and automatic chocolate wrapping machine whose size should be of 2×4 feet approximately.The cost of the machine should not exceed more than Rs4000,the machine should be user friendly and parts should be easily removed and easily cleaned.The machine should be able to work on electric power supply only.The machine should be portable and the machine should have adjustable speed.The machine should be able to accept the chocolate of size 10-7 cm.  
+Design a hygienic and semi-automatic chocolate wrapping machine whose size should be 2*4*2 feet approximately.The cost of the machine should not exceed more than Rs 4000,the machine should be user friendly and parts should be easily removable and easily cleaned.The machine should be able to work on electric power supply only.The machine should be portable and the machine should have adjustable speed.The machine should be able to accept the chocolate of size 4*10 cm(breadth*length).It should also include LED indication for shortage of material.  
