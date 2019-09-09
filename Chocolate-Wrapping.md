@@ -123,7 +123,7 @@ Commonly used flow wrap films
 * [4].https://images.app.goo.gl/1Ay1Ya97XdKU6CsM6
 * [5]. www.loeschpack.com 
 * [6].https://images.app.goo.gl/ifrw9JnHejCj7zFG8
-* [7]. https://crawfordpackaging.com8]. 
+* [7].https://crawfordpackaging.com/packaging-equipment/flow-wrappers/rgd-vr-8-master#vr8-flow-wrapper 
 * [8]https://ideaexchange.uakron.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1533&context=honors_research_projects
 * www.google.com
 
