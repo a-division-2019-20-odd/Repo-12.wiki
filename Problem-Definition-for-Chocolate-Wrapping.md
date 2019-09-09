@@ -56,6 +56,7 @@ Ans- 2 to 3 months
 1. Automaticity
 1. User friendly
 1. Portability
+1. wrapping tightly
 
 ## Pair-wise Comparison Chart:
 
