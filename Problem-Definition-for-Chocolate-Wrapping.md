@@ -57,7 +57,7 @@ Design a hygienic and semi-automatic chocolate wrapping machine which is user fr
 # Constraints
 
 1. 2×4×2 Feet Machine
-1. Not exceed Rs 4000 cost
+1. Cost should not exceed Rs 4000
 1. Electrical Power Supply
 1. 4×10 cm(breadth×length) Chocolate size
    
