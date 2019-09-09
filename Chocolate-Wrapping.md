@@ -87,7 +87,7 @@ Commonly used flow wrap films
 
 
 
-|Sl no.|Component|  Mechanisms  | Reference |
+|Sl no.|Component| Working of Component | Reference |
 |-----|--------|----------|------|
 | 1 | Pulleys | A pulley is a wheel with a groove along its edge, that holds a rope or cable. They reduce the amount of force needed to lift the load | https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Pulley |
 | 2 | Gears |  A gear is a wheel with teeth on it. You can connect gears together so that as one gear turns, it turns the other gears as the teeth push on the teeth of other gears. When one gear is turned all gears turn | https://study.com/academy/lesson/how-do-gears-work.html |
