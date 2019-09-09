@@ -1,3 +1,32 @@
+# Question and Answers:
+
+1. Machine should be automatic or manual one?
+Ans- Automatic
+
+1. You wish to have it portable or fixed?
+Ans- Portable
+
+1. What should be the dimensions of the machine?
+Ans- 2*4 feet
+
+1. What should be the cost of machine?
+Ans- Rs 4000
+
+1. Should it be battery powered or by electricity?
+Ans- Electric power supply
+
+1. What should be the size of the chocolates to be wrapped?
+Ans- 10-7 cm
+
+1. The speed of wrapping should be fixed or adjustable?
+Ans- Adjustable
+
+1. Machine should start at once or all parts require switching on?
+Ans- Start working at once
+
+1. What extra features do you require?
+Ans- Easily removable and cleanable parts, user friendly and hygienic.
+ 
 # Objectives:
 1. Hygiene
 1. Automaticity
