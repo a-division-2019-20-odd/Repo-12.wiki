@@ -52,7 +52,7 @@ Ans- Plastic
 Ans- 2 to 3 months
  
 # Objectives:
-1. Hygiene
+
 1. Automaticity
 1. User friendly
 1. Portability
@@ -62,23 +62,24 @@ Ans- 2 to 3 months
 
 
 ***
-|Priorities|Hygiene|Automaticity|User Friendly|Portability|Score|
-|---|---|---|---|----|----|
-|wrapping |-|1|1|1|3|
-|Automaticity|0|-|0|1|1|
-|User Friendly|0|1|-|1|2|
-|Portability|0|0|0|-|0|
+|Priorities|Wrapping|Automaticity|User Friendly|Portability|Tight wrap|Score|
+|---|---|---|---|----|----|---|
+|Wrapping|-|1|1|1|1|4|
+|Automaticity|0|-|0|1|1|1|3|
+|User Friendly|0|1|-|1|1|2|
+|Portability|0|0|0|-|0|0|
+|Tight wrap|0|0|0|1|-|1|
 
 ### Rank the objectives in order of decreasing value of importance and the list is
-1. wrappin g chocolate with wrapper
+1. Wrapping chocolate with wrapper
 1. User friendly
 1. Automaticity
 1. Portability
-1. tightly wrapping
+1. Tight wrap
 
 ### Problem definition for version 1.1
 
-Design a hygienic and semi-automatic chocolate wrapping machine which is user friendly and also it should be portable.
+Design a semi-automatic chocolate wrapping machine with a plastic wrapper which is user friendly, should be portable and have a tight wrap.
 
 # Constraints
 
@@ -89,10 +90,13 @@ Design a hygienic and semi-automatic chocolate wrapping machine which is user fr
 1. Bar or cuboidal shaped chocolates
 1. Metal framework
 1. 0.05 mm thickness of wrapper
-   
+1. 10 kg weight of machine
+1. Small scale production
+1. 2 to 3 months product delivery time
+
 ### Problem definition for version 1.2
 
-Design a hygienic and semi-automatic chocolate wrapping machine with approximately 2×4×2 feet in its size, which should not exceed more than 4000 Rs in its cost, the machine should be user friendly and should work on electrical power only. Machine should be portable and it should handle chocolate size of range 4×10 cm(breadth×length). It should accept bar or cuboidal shaped chocolates, have a metal framework and the thickness of the wrapper should be 0.05 mm approximately.
+Design a semi-automatic chocolate wrapping machine for small scale production with approximately 2×4×2 feet in its size and 10 kg weight, which should not exceed more than 4000 Rs in its cost, the machine should be user friendly and should work on electrical power only. Machine should be portable and it should handle chocolate size of range 4×10 cm(breadth×length). It should accept bar or cuboidal shaped chocolates, have a metal framework and the thickness of the wrapper should be 0.05 mm approximately. It should be delivered in 2 to 3 months.
 
 # Functions
 
@@ -102,4 +106,4 @@ Design a hygienic and semi-automatic chocolate wrapping machine with approximate
 
 ### Problem definition for version 1.3
 
-Design a hygienic and semi-automatic chocolate wrapping machine whose size should be 2×4×2 feet approximately.The cost of the machine should not exceed more than Rs 4000,the machine should be user friendly and parts should be easily removable and easily cleaned.The machine should be able to work on electric power supply only.The machine should be portable and the machine should have adjustable speed.The machine should be able to accept the chocolate of size 4×10 cm(breadth×length).It should accept bar or cuboidal shaped chocolates, have a metal framework with thickness of wrapper being 0.05 mm approximately. It should also include LED indication for shortage of material.  
+Design a semi-automatic chocolate wrapping machine for small scale production whose size should be 2×4×2 feet approximately and 10 kg weight.The cost of the machine should not exceed more than Rs 4000,the machine should be user friendly and parts should be easily removable and easily cleaned.The machine should be able to work on electric power supply only.The machine should be portable and the machine should have adjustable speed.The machine should be able to accept the chocolate of size 4×10 cm(breadth×length).It should accept bar or cuboidal shaped chocolates, have a metal framework with thickness of wrapper being 0.05 mm approximately. It should also include LED indication for shortage of material. The machine should be delivered in 2 to 3 months
