@@ -44,7 +44,5 @@ often used as cutting / cutter head for short, is the leading edge of a boring m
    (6)combination film
 
 
-# reference
 
-https://craw fordpackaging.com
    
