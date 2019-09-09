@@ -25,7 +25,31 @@ Ans- Adjustable
 Ans- LED Blink
 
 1. What extra features do you require?
-Ans- Easily removable and cleanable parts, user friendly and hygienic.
+Ans- Easily removable and cleanable parts, user friendly and hygiene
+
+1. What should be the shape of chocolate bar to be wrapped?
+Ans- Cuboidal or bar shaped.
+
+1. What material do you want for the body?
+Ans- Metal framework.
+
+1. What should be the thickness of wrapper?
+Ans- 0.05 mm approximately.
+
+1. What should be the weight of the machine?
+Ans- 10 kg
+
+1. Is the machine required for large scale or small scale production?
+Ans- Small scale
+
+1. What color do you want on the body?
+Ans- Silver
+
+1. What should be the material of the wrapper?
+Ans- Plastic
+
+1. In how much time do you want the machine?
+Ans- 2 to 3 months
  
 # Objectives:
 1. Hygiene
@@ -60,10 +84,13 @@ Design a hygienic and semi-automatic chocolate wrapping machine which is user fr
 1. Cost should not exceed Rs 4000
 1. Electrical Power Supply
 1. 4×10 cm(breadth×length) Chocolate size
+1. Bar or cuboidal shaped chocolates
+1. Metal framework
+1. 0.05 mm thickness of wrapper
    
 ### Problem definition for version 1.2
 
-Design a hygienic and semi-automatic chocolate wrapping machine with approximately 2×4×2 feet in its size, which should not exceed more than 4000 Rs in its cost, the machine should be user friendly and should work on electrical power only. Machine should be portable and it should handle chocolate size of range 4×10 cm(breadth×length).
+Design a hygienic and semi-automatic chocolate wrapping machine with approximately 2×4×2 feet in its size, which should not exceed more than 4000 Rs in its cost, the machine should be user friendly and should work on electrical power only. Machine should be portable and it should handle chocolate size of range 4×10 cm(breadth×length). It should accept bar or cuboidal shaped chocolates, have a metal framework and the thickness of the wrapper should be 0.05 mm approximately.
 
 # Functions
 
@@ -73,4 +100,4 @@ Design a hygienic and semi-automatic chocolate wrapping machine with approximate
 
 ### Problem definition for version 1.3
 
-Design a hygienic and semi-automatic chocolate wrapping machine whose size should be 2×4×2 feet approximately.The cost of the machine should not exceed more than Rs 4000,the machine should be user friendly and parts should be easily removable and easily cleaned.The machine should be able to work on electric power supply only.The machine should be portable and the machine should have adjustable speed.The machine should be able to accept the chocolate of size 4×10 cm(breadth×length).It should also include LED indication for shortage of material.  
+Design a hygienic and semi-automatic chocolate wrapping machine whose size should be 2×4×2 feet approximately.The cost of the machine should not exceed more than Rs 4000,the machine should be user friendly and parts should be easily removable and easily cleaned.The machine should be able to work on electric power supply only.The machine should be portable and the machine should have adjustable speed.The machine should be able to accept the chocolate of size 4×10 cm(breadth×length).It should accept bar or cuboidal shaped chocolates, have a metal framework with thickness of wrapper being 0.05 mm approximately. It should also include LED indication for shortage of material.  
