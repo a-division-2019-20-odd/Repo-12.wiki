@@ -10,7 +10,7 @@ Ans- Portable
 Ans- 2*4 feet
 
 1. What should be the cost of machine?
-Ans- Rs 4000
+Ans- Should not exceed Rs 4000
 
 1. Should it be battery powered or by electricity?
 Ans- Electric power supply
@@ -57,7 +57,7 @@ Design a hygienic and automatic chocolate wrapping machine which is user friendl
 # Constraints
 
 1. 2×4 Feet Machine
-1. Rs.4000 cost
+1. Not exceed Rs 4000 cost
 1. Electrical Power Supply
 1. 10-7 cm Chocolate 
    
