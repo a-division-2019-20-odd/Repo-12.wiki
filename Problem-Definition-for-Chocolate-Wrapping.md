@@ -71,7 +71,7 @@ Ans- 2 to 3 months
 |Tight wrap|0|0|0|1|-|1|
 
 ### Rank the objectives in order of decreasing value of importance and the list is
-1. Wrapping chocolate with wrapper
+1. Wrapping chocolate
 1. User friendly
 1. Automaticity
 1. Portability
@@ -79,7 +79,7 @@ Ans- 2 to 3 months
 
 ### Problem definition for version 1.1
 
-Design a semi-automatic chocolate wrapping machine with a plastic wrapper which is user friendly, should be portable and have a tight wrap.
+Design a semi-automatic chocolate wrapping machine which is user friendly, should be portable and have a tight wrap.
 
 # Constraints
 
@@ -100,8 +100,12 @@ Design a semi-automatic chocolate wrapping machine for small scale production wi
 
 # Functions
 
+1. Grabbing of wrapper. 
+1. Manual input of chocolates. 
+1. Adjustment of wrapping speed. Adjustable speed (Low-1 chocolate/min, Medium-2 chocolates/min, High-3 chocolates/min). 
+1. Wrapping of chocolate. 
 1. LED indication of shortage of materials.  
-1. Adjustable speed (Low-1 chocolate/min, Medium-2 chocolates/min, High-3 chocolates/min)
+1. Collection of wrapped chocolate. 
 1. Easily removable and cleanable parts
 
 ### Problem definition for version 1.3
