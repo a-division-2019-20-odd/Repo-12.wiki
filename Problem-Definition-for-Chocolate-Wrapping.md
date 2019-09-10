@@ -28,7 +28,7 @@ Ans- LED Blink
 Ans- Easily removable and cleanable parts, user friendly and hygiene
 
 1. What should be the shape of chocolate bar to be wrapped?
-Ans- Cuboidal or bar shaped.
+Ans- Cuboidal bar shaped.
 
 1. What material do you want for the body?
 Ans- Metal framework.
@@ -46,7 +46,7 @@ Ans- Small scale
 Ans- Silver
 
 1. What should be the material of the wrapper?
-Ans- Plastic
+Ans- Aluminium foil
 
 1. In how much time do you want the machine?
 Ans- 2 to 3 months
@@ -87,7 +87,7 @@ Design a semi-automatic chocolate wrapping machine which is user friendly, shoul
 1. Cost should not exceed Rs 4000
 1. Electrical Power Supply
 1. 4×10 cm(breadth×length) Chocolate size
-1. Bar or cuboidal shaped chocolates
+1. Cuboidal bar shaped chocolates
 1. Metal framework
 1. 0.05 mm thickness of wrapper
 1. 10 kg weight of machine
@@ -96,7 +96,7 @@ Design a semi-automatic chocolate wrapping machine which is user friendly, shoul
 
 ### Problem definition for version 1.2
 
-Design a semi-automatic chocolate wrapping machine for small scale production with approximately 2×4×2 feet in its size and 10 kg weight, which should not exceed more than 4000 Rs in its cost, the machine should be user friendly and should work on electrical power only. Machine should be portable and it should handle chocolate size of range 4×10 cm(breadth×length). It should accept bar or cuboidal shaped chocolates, have a metal framework and the thickness of the wrapper should be 0.05 mm approximately. It should be delivered in 2 to 3 months.
+Design a semi-automatic chocolate wrapping machine for small scale production with approximately 2×4×2 feet in its size and 10 kg weight, which should not exceed more than 4000 Rs in its cost, the machine should be user friendly and should work on electrical power only. Machine should be portable and it should handle chocolate size of range 4×10 cm(breadth×length). It should accept cuboidal bar shaped chocolates, have a metal framework and the thickness of the wrapper should be 0.05 mm approximately. It should be delivered in 2 to 3 months.
 
 # Functions
 
@@ -110,4 +110,4 @@ Design a semi-automatic chocolate wrapping machine for small scale production wi
 
 ### Problem definition for version 1.3
 
-Design a semi-automatic chocolate wrapping machine for small scale production whose size should be 2×4×2 feet approximately and 10 kg weight.The cost of the machine should not exceed more than Rs 4000,the machine should be user friendly and parts should be easily removable and easily cleaned.The machine should be able to work on electric power supply only.The machine should be portable and the machine should have adjustable speed.The machine should be able to accept the chocolate of size 4×10 cm(breadth×length).It should accept bar or cuboidal shaped chocolates, have a metal framework with thickness of wrapper being 0.05 mm approximately. It should also include LED indication for shortage of material. The machine should be delivered in 2 to 3 months
+Design a semi-automatic chocolate wrapping machine for small scale production whose size should be 2×4×2 feet approximately and 10 kg weight.The cost of the machine should not exceed more than Rs 4000,the machine should be user friendly and parts should be easily removable and easily cleaned.The machine should be able to work on electric power supply only.The machine should be portable and the machine should have adjustable speed.The machine should be able to accept the chocolate of size 4×10 cm(breadth×length).It should accept cuboidal bar shaped chocolates, have a metal framework with thickness of wrapper being 0.05 mm approximately. It should also include LED indication for shortage of material. The machine should be delivered in 2 to 3 months
