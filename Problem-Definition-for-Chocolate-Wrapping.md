@@ -37,7 +37,7 @@ Ans- Metal framework.
 Ans- 0.05 mm approximately.
 
 1. What should be the weight of the machine?
-Ans- 10 kg
+Ans- 4 kg
 
 1. Is the machine required for large scale or small scale production?
 Ans- Small scale
