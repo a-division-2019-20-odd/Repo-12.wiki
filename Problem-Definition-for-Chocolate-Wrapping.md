@@ -62,16 +62,14 @@ Ans- 2 to 3 months
 
 
 ***
-|Priorities|Wrapping|Automaticity|User Friendly|Portability|Tight wrap|Score|
-|---|---|---|---|----|----|---|
-|Wrapping|-|1|1|1|1|4|
-|Automaticity|0|-|0|1|1|1|3|
-|User Friendly|0|1|-|1|1|2|
-|Portability|0|0|0|-|0|0|
-|Tight wrap|0|0|0|1|-|1|
+|Priorities|Automaticity|User Friendly|Portability|Tight wrap|Score|
+|---|---|---|----|----|---|
+|Automaticity|-|0|1|1|2|
+|User Friendly|1|-|1|1|3|
+|Portability|0|0|-|0|0|
+|Tight wrap|0|0|1|-|1|
 
 ### Rank the objectives in order of decreasing value of importance and the list is
-1. Wrapping chocolate
 1. User friendly
 1. Automaticity
 1. Portability
