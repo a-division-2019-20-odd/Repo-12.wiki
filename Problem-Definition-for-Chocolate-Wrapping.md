@@ -19,7 +19,7 @@ Ans- Electric power supply
 Ans- 4×10 cm (breadth×length)
 
 1. The speed of wrapping should be fixed or adjustable?
-Ans- Adjustable
+Ans- Fixed
 
 1. How do you want to indicate the shortage of material?
 Ans- LED Blink
@@ -55,8 +55,8 @@ Ans- 2 to 3 months
 
 1. Automaticity
 1. User friendly
-1. Portability
-1. Tight wrap
+1. tight wrap
+1. portability
 
 ## Pair-wise Comparison Chart:
 
@@ -72,8 +72,8 @@ Ans- 2 to 3 months
 ### Rank the objectives in order of decreasing value of importance and the list is
 1. User friendly
 1. Automaticity
-1. Portability
 1. Tight wrap
+1. portability
 
 ### Problem definition for version 1.1
 
@@ -97,8 +97,7 @@ Design a semi-automatic chocolate wrapping machine for small scale production wi
 
 1. Grabbing of wrapper. 
 1. Manual input of chocolates. 
-1. Sense the chocolate(IR sensor). 
-1. Adjustment of wrapping speed. Adjustable speed (Low-1 chocolate/min, Medium-2 chocolates/min, High-3 chocolates/min). 
+1. Sense the chocolate(IR sensor).  
 1. Wrapping of chocolate. 
 1. Collection of wrapped chocolate. 
 1. LED indication of shortage of materials.  
@@ -107,4 +106,4 @@ Design a semi-automatic chocolate wrapping machine for small scale production wi
 
 ### Problem definition for version 1.3
 
-Design a semi-automatic chocolate wrapping machine for small scale production whose size should be 2×4×2 feet approximately and 10 kg weight.The cost of the machine should not exceed more than Rs 4000,the machine should be user friendly and parts should be easily removable and easily cleaned.The machine should be able to work on electric power supply only.The machine should be portable and the machine should have adjustable speed.The machine should be able to accept the chocolate of size 4×10 cm(breadth×length).It should accept bar shaped chocolates, have a metal framework with thickness of wrapper being 0.05 mm approximately. The machine should grab the wrapper, take in chocolate manually,sense the chocolate, wrap it and collect wrapped chocolate. It should also include LED indication for shortage of material. It should also indicate the completion of the process.
+Design a semi-automatic chocolate wrapping machine for small scale production whose size should be 2×4×2 feet approximately and 10 kg weight.The cost of the machine should not exceed more than Rs 4000,the machine should be user friendly and parts should be easily removable and easily cleaned.The machine should be able to work on electric power supply only.The machine should be portable and the machine should have fixed speed.The machine should be able to accept the chocolate of size 4×10 cm(breadth×length).It should accept bar shaped chocolates, have a metal framework with thickness of wrapper being 0.05 mm approximately. The machine should grab the wrapper, take in chocolate manually,sense the chocolate, wrap it and collect wrapped chocolate. It should also include LED indication for shortage of material. It should also indicate the completion of the process.
