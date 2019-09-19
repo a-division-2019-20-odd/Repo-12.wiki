@@ -28,3 +28,10 @@ Design a semi-automatic chocolate wrapping machine for small scale production wh
 | |7.Seal the ends of the wrapper|
 | |8.Dispense the chocolate|
 |9.Collect the chocolate| |
+
+### FUNCTION TREE:
+
+
+### GLASS BOX REPRESENTATION:
+
+### MORPHOLOGICAL CHART:
