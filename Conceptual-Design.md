@@ -5,12 +5,12 @@ Design a semi-automatic chocolate wrapping machine for small scale production wh
 
 
 ***
-|INPUTS|OUTPUTS|indicate the completion of the process.
 
+|INPUTS|OUTPUTS|
 |---|---|
-|1. Electrical Supply|2. LED Indication|
-|3. Wrapper|4. Wrapped Chocolate|
-|5. Chocolate Bar||
+|1.Electrical Supply|2.LED Indication|
+|3.Wrapper|4.Wrapped Chocolate|
+|5.Chocolate Bar| |
 
 ## BLACK BOX REPRESENTATION:
 
