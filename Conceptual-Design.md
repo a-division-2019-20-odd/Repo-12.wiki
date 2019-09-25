@@ -27,7 +27,8 @@ Design a semi-automatic chocolate wrapping machine for small scale production wh
 | |6.Wrap the chocolate|
 | |7.Seal the ends of the wrapper|
 | |8.Dispense the chocolate|
-|9.Collect the chocolate| |
+| |9.Alert the user|
+|10.Collect the chocolate| |
 
 ### FUNCTION TREE:
 
