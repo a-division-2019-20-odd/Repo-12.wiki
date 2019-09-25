@@ -37,3 +37,7 @@ Design a semi-automatic chocolate wrapping machine for small scale production wh
 
 
 ### MORPHOLOGICAL CHART:
+
+|functions|mean 1|mean 2|mean 3|mean 4|
+|---------|------|------|------|------|
+|transfer of chocolate|conveyor belt ![]( belthttps://media4.picsearch.com/is?3nl9KOBF_7JauJjeL2Ni6TR2kHMP8_Exz6o61aQVvc8&height=226)|
