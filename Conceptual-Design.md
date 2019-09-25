@@ -40,4 +40,5 @@ Design a semi-automatic chocolate wrapping machine for small scale production wh
 
 |functions|mean 1|mean 2|mean 3|mean 4|
 |---------|------|------|------|------|
-|transfer of chocolate|conveyor belt ![]( https://media4.picsearch.com/is?3nl9KOBF_7JauJjeL2Ni6TR2kHMP8_Exz6o61aQVvc8&height=226)|Ramp ![](https://media2.picsearch.com/is?lpKtFB18AiJ7ubDN-C8TzqX1oLe0tJ9vAOeBeBJdV_Y&height=255)|by hand ![](https://media5.picsearch.com/is?464NAIZZqBRUIEOabajWsbnGYCW1y8lN2oj0g4eWdJ4&height=341)|  |
+|transfer of chocolate|conveyor belt ![]( https://media4.picsearch.com/is?3nl9KOBF_7JauJjeL2Ni6TR2kHMP8_Exz6o61aQVvc8&height=226)|Ramp ![](https://media2.picsearch.com/is?lpKtFB18AiJ7ubDN-C8TzqX1oLe0tJ9vAOeBeBJdV_Y&height=255)|by hand ![](https://media5.picsearch.com/is?464NAIZZqBRUIEOabajWsbnGYCW1y8lN2oj0g4eWdJ4&height=341)|      |
+|wrapping method|robotic arm ![](https://media4.picsearch.com/is?00FXv5qZGGFsZqf08kleGQE0DSdKZNfqZ9ooNgnhpEw&height=255)|horizontal wrapping ![](https://media3.picsearch.com/is?eYpt7bKDaPsQWW0aQ1trBmIgcjVJv2cHEVI3Q53tqEI&height=240)|vertical wrapping ![](https://media5.picsearch.com/is?9eYEOmn9MlposD4inx7VVlZmYfIfDTjjb_iyfNQlaIQ&height=341)|folding ![](https://media2.picsearch.com/is?eqxGbQsXSwuEOSJCY2VZkyqwBWj9hs1J2SrMUHs_vX4&height=240)|
