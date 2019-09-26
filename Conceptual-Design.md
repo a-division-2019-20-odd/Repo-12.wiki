@@ -31,8 +31,7 @@ Design a semi-automatic chocolate wrapping machine for small scale production wh
 |10.Collect the chocolate| |
 
 ### FUNCTION TREE:
-
-
+![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/FUNCTION%20TREE.png)
 ### GLASS BOX REPRESENTATION:
 
 
