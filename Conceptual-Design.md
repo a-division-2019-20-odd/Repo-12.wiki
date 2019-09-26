@@ -24,6 +24,8 @@ Design a semi-automatic chocolate wrapping machine for small scale production wh
 |----|----|
 |1.Switch on the machine|2.Machine starts|
 | | 3.LED light glows|
+|4.Manual input of chocolate|5.Accept the chocolate|
+|   |6.Sense the chocolate|
 
 ## Processing Unit:
 
@@ -31,8 +33,6 @@ Design a semi-automatic chocolate wrapping machine for small scale production wh
 
 |User actions|Machine behaviour|
 |---|---|
-|4.Manual input of chocolate|5.Accept the chocolate
-|   |6.Sense the chocolate|
 | |7.Wrap the chocolate|
 | |8.Seal/twist the ends of the wrapper|
 
