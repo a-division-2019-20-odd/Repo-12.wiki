@@ -33,7 +33,7 @@ Design a semi-automatic chocolate wrapping machine for small scale production wh
 ### FUNCTION TREE:
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/FUNCTION%20TREE.png)
 ### GLASS BOX REPRESENTATION:
-
+![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/GLASS%20BOX.png)
 
 ### MORPHOLOGICAL CHART:
 
