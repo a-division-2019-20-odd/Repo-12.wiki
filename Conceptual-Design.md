@@ -13,22 +13,36 @@ Design a semi-automatic chocolate wrapping machine for small scale production wh
 |5.Chocolate Bar| |
 
 ## BLACK BOX REPRESENTATION:
-![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/BLACK%20BOX.png)
+![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/BLACK%20BOX.png):
 
-## USER ACTIONS AND MACHINE BEHAVIOR:
-
+## User action and Machine behaviour:
+## Input Unit:
 ***
 
 |User actions|Machine Behavior|
 |----|----|
 |1.Switch on the machine|2.Machine starts|
-|3.Manual input of chocolate|4.Accept the chocolate
-|   |5.Sense the chocolate|
-| |6.Wrap the chocolate|
-| |7.Seal the ends of the wrapper|
-| |8.Dispense the chocolate|
-| |9.Alert the user|
-|10.Collect the chocolate| |
+| | 3.LED light glows|
+
+## Processing Unit:
+
+***
+
+|User actions|Machine behaviour|
+|---|---|
+|1.Manual input of chocolate|2.Accept the chocolate
+|   |3.Sense the chocolate|
+| |4.Wrap the chocolate|
+| |5.Seal the ends of the wrapper|
+
+## Dispensing Unit:
+
+***
+
+|User actions|Machine behaviour|
+| |1.Dispense the chocolate|
+| |2.Alert the user|
+|3.Collect the chocolate| |
 
 ### FUNCTION TREE:
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/FUNCTION%20TREE.png)
