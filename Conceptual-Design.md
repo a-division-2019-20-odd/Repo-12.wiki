@@ -13,7 +13,7 @@ Design a semi-automatic chocolate wrapping machine for small scale production wh
 |5.Chocolate Bar| |
 
 ## BLACK BOX REPRESENTATION:
-
+![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/BLACK%20BOX.png)
 
 ## USER ACTIONS AND MACHINE BEHAVIOR:
 
