@@ -52,5 +52,31 @@ The Best Concept selected is ---------
 |                      | Tight wrap   |             |               |
 |                      |              |             |               |
 
+**Selected design** :
+****
+According to the scores given to the conceptual designs in pugh chart, Design   is the most appropriate for chocolate wrapping.
 
 
+**Clustering of Subfunctions and Functions into sub system in glass box/functional tree**:
+****
+
+**Identified list of subsystems :**
+****
+|S.I no|   Subsystem name  |
+|------|-------------------|
+|   1. |   Input           |
+|   2. |   Processing      |
+|   3. | Completion Of Process|
+
+**System Interaction Details**
+****
+Interaction Details:
+
+1.Material Interaction-
+   Unwrapped chocolate goes from the 'Input' subsystem to the 'Processing' subsystem where the wrapping takes place and then the wrapped chocolate enters the 'Completion of Process' subsystem for dispensing.
+
+2.Energy Interaction-
+      Energy interactions are taking place between one subsystem and the other. Electrical energy which enters is converted into mechanical energy in the second subsystem and in third subsystem electrical energy is converted into light energy to alert the user.
+
+3.Data interaction-
+        Data is shared between the subsystems for the proper working of the constituent parts of the system and for the work to happen in a synced manner.
