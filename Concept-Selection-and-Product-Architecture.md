@@ -8,7 +8,7 @@
     
 ****
   | s.no | Objectives  | Weightage |
-  |------|------------ |-----------|
+  |------|-------------|-----------|
   |  01  | Automacity  |           |
   |  02  | Userfriendly|           |
   |  03  | Portability |           |
