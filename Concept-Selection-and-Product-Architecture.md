@@ -15,6 +15,8 @@
   |  04  | Tight Wrap  |           |
 
 **PUGH chart**
+
+****
 |  objectives  | Design idea 1 |Design idea 2| Design idea 3 | Design idea 4 |
 |--------------|---------------|-------------|---------------|---------------|
 | Automacity   |               |             |               |               |
