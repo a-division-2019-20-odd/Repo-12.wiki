@@ -1,8 +1,8 @@
 **Below are the identified and prioritised Objectives**
  1.Automacity
- 2.Use friendly
- 3.Portability
- 4.Tight wrap
+ 1.Use friendly
+ 1.Portability
+ 1.Tight wrap
 
 **Assign weightage for the stated objectives**
     
@@ -14,7 +14,7 @@
   |  03  | Portability |           |
   |  04  | Tight Wrap  |           |
 
-PUGH chart
+**PUGH chart**
 | objectives   | Design idea 1 |Design idea 2| Design idea 3 | Design idea 4 |
 |------------  |---------------|-------------|---------------|---------------|
 | Automacity   |               |             |               |               |
