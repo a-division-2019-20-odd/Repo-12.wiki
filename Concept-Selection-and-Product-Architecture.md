@@ -30,7 +30,7 @@
 
 The Best Concept selected is ---------
 
-Justifications:
+**Justifications**:
 ****
 | Design idea No.  | Objectives   | Score given | Justifications| 
 |------------------|--------------|-------------|---------------|
@@ -53,7 +53,7 @@ Justifications:
 |   4.             | User friendly|             |               |
 |                  |  portability |             |               |
 |                  | Tight wrap   |             |               |
-|------------------|--------------|-------------|---------------|
+|                  |              |             |               |
 
 
 
