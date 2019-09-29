@@ -32,28 +32,25 @@ The Best Concept selected is ---------
 
 **Justifications**:
 ****
-| Design idea No.  | Objectives   | Score given | Justifications| 
-|------------------|--------------|-------------|---------------|
-|                  | Automacity   |             |               |
-|   1.             | User friendly|             |               |
-|                  |  portability |             |               |
-|                  | Tight wrap   |             |               |
-|------------------|--------------|-------------|---------------|
-|                  | Automacity   |             |               |
-|   2.             | User friendly|             |               |
-|                  |  portability |             |               |
-|                  | Tight wrap   |             |               |
-|------------------|--------------|-------------|---------------|
-|                  | Automacity   |             |               |
-|   3.             | User friendly|             |               |
-|                  |  portability |             |               |
-|                  | Tight wrap   |             |               |
-|------------------|--------------|-------------|---------------|
-|                  | Automacity   |             |               |
-|   4.             | User friendly|             |               |
-|                  |  portability |             |               |
-|                  | Tight wrap   |             |               |
-|                  |              |             |               |
+| Design idea No.      | Objectives   | Score given | Justifications| 
+|----------------------|--------------|-------------|---------------|
+|    1.                | Automacity   |             |               |
+|                      | User friendly|             |               |
+|                      |  portability |             |               |
+|                      | Tight wrap   |             |               |
+|     2.               | Automacity   |             |               |
+|                      | User friendly|             |               |
+|                      |  portability |             |               |
+|                      | Tight wrap   |             |               |
+|      3.              | Automacity   |             |               |
+|                      | User friendly|             |               |
+|                      |  portability |             |               |
+|                      | Tight wrap   |             |               |
+|       4.             | Automacity   |             |               |
+|                      | User friendly|             |               |
+|                      |  portability |             |               |
+|                      | Tight wrap   |             |               |
+|                      |              |             |               |
 
 
 
