@@ -27,3 +27,33 @@
 |  + Score     |               |             |               |               |
 | - Score      |               |             |               |               |
 |    Total     |               |             |               |               |
+
+The Best Concept selected is ---------
+
+Justifications:
+****
+| Design idea No.  | Objectives   | Score given | Justifications| 
+|------------------|--------------|-------------|---------------|
+|                  | Automacity   |             |               |
+|   1.             | User friendly|             |               |
+|                  |  portability |             |               |
+|                  | Tight wrap   |             |               |
+|------------------|--------------|-------------|---------------|
+|                  | Automacity   |             |               |
+|   2.             | User friendly|             |               |
+|                  |  portability |             |               |
+|                  | Tight wrap   |             |               |
+|------------------|--------------|-------------|---------------|
+|                  | Automacity   |             |               |
+|   3.             | User friendly|             |               |
+|                  |  portability |             |               |
+|                  | Tight wrap   |             |               |
+|------------------|--------------|-------------|---------------|
+|                  | Automacity   |             |               |
+|   4.             | User friendly|             |               |
+|                  |  portability |             |               |
+|                  | Tight wrap   |             |               |
+|------------------|--------------|-------------|---------------|
+
+
+
