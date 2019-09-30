@@ -1,6 +1,6 @@
 **Below are the identified and prioritised Objectives**
 ****
- 1. Automacity
+ 1. Automaticity
 1.  User friendly
 1.  Portability
 1.  Tight wrap
