@@ -20,36 +20,36 @@
 ****
 |  objectives  | Design idea 1 |Design idea 2| Design idea 3 | Design idea 4 |
 |--------------|---------------|-------------|---------------|---------------|
-| Automaticity   |             |  Datum        |               |               |
-| User friendly|               |  Datum           |               |               |
-|Portability   |               |  Datum           |               |               |
-|Tight wrap    |               |  Datum           |               |               |
-|  + Score     |               |             |               |               |
-| - Score      |               |             |               |               |
-|    Total     |               |             |               |               |
+| Automaticity   |   +          |  Datum        |  -          |     +         |
+| User friendly|    -          |  Datum           |  +            |   ++            |
+|Portability   |     -          |  Datum           |   --            |   -            |
+|Tight wrap    |     +         |  Datum           |   +            |   ++            |
+|  + Score     |     10         |             |      13         |    32           |
+| - Score      |     11          |             |     10          |   2            |
+|    Total     |       -1        |     0        |     3          |  30             |
 
-The Best Concept selected is ---------
+The Best Concept selected is Design idea 4
 
 **Justifications**:
 ****
 | Design idea No.      | Objectives   | Score given | Justifications| 
 |----------------------|--------------|-------------|---------------|
-|    1.                | Automaticity   |             |               |
-|                      | User friendly|             |               |
-|                      |  Portability |             |               |
-|                      | Tight wrap   |             |               |
-|     2.               | Automaticity   |             |               |
-|                      | User friendly|             |               |
-|                      |  Portability |             |               |
-|                      | Tight wrap   |             |               |
-|      3.              | Automaticity   |             |               |
-|                      | User friendly|             |               |
-|                      |  Portability |             |               |
-|                      | Tight wrap   |             |               |
-|       4.             | Automaticity   |             |               |
-|                      | User friendly|             |               |
-|                      |  Portability |             |               |
-|                      | Tight wrap   |             |               |
+|    1.                | Automaticity   |   6        |               |
+|                      | User friendly|     9        |               |
+|                      |  Portability |     2        |               |
+|                      | Tight wrap   |     4        |               |
+|     2.               | Automaticity   |    0         |               |
+|                      | User friendly|      0       |               |
+|                      |  Portability |      0       |               |
+|                      | Tight wrap   |      0       |               |
+|      3.              | Automaticity   |   6          |               |
+|                      | User friendly|     9        |               |
+|                      |  Portability |     4        |               |
+|                      | Tight wrap   |     4        |               |
+|       4.             | Automaticity   |   6          |               |
+|                      | User friendly|     18        |               |
+|                      |  Portability |     2        |               |
+|                      | Tight wrap   |      8       |               |
 |                      |              |             |               |
 
 **Selected design** :
