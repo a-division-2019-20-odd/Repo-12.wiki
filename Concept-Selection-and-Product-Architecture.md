@@ -38,10 +38,10 @@ The Best Concept selected is Design idea 4
 |                      | User friendly|     9        |               |
 |                      |  Portability |     2        |               |
 |                      | Tight wrap   |     4        |               |
-|     2.               | Automaticity   |    0         |    Datum           |
-|                      | User friendly|      0       |      Datum         |
-|                      |  Portability |      0       |      Datum         |
-|                      | Tight wrap   |      0       |      Datum         |
+|     2.               | Automaticity   |    0         |        Datum           |
+|                      | User friendly|      0       |          Datum         |
+|                      |  Portability |      0       |          Datum         |
+|                      | Tight wrap   |      0       |          Datum         |
 |      3.              | Automaticity   |   6          |               |
 |                      | User friendly|     9        |               |
 |                           |  Portability |     4        |               |
