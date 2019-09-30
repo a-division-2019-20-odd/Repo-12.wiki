@@ -44,13 +44,14 @@ The Best Concept selected is Design idea 4
 |                      | Tight wrap   |      0       |               |
 |      3.              | Automaticity   |   6          |               |
 |                      | User friendly|     9        |               |
-|                      |  Portability |     4        |               |
+|                           |  Portability |     4        |               |
 |                      | Tight wrap   |     4        |               |
-|       4.             | Automaticity   |   6          |               |
-|                      | User friendly|     18        |               |
-|                      |  Portability |     2        |               |
-|                      | Tight wrap   |      8       |               |
-|                      |              |             |               |
+|       4.             | Automaticity   |   6          | As in the selected machine transportation is done by             conveyor belt  and the sealing is done by the sealing machine|
+|                      | User friendly|     18        | As the folding and sealing is done by the machine itself,the manual work is to put the chocolate   |
+|                      |  Portability |     2        |  portability is not that much necessary             |
+|                      | Tight wrap   |      8       |  Tight wrapping doesn't make that difference when compared with  loose wrapping|
+                                                                  
+
 
 **Selected design** :
 ****
