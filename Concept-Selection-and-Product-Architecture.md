@@ -20,10 +20,10 @@
 ****
 |  objectives  | Design idea 1 |Design idea 2| Design idea 3 | Design idea 4 |
 |--------------|---------------|-------------|---------------|---------------|
-| Automaticity   |               |             |               |               |
-| User friendly|               |             |               |               |
-|Portability   |               |             |               |               |
-|Tight wrap    |               |             |               |               |
+| Automaticity   |             |  Datum        |               |               |
+| User friendly|               |  Datum           |               |               |
+|Portability   |               |  Datum           |               |               |
+|Tight wrap    |               |  Datum           |               |               |
 |  + Score     |               |             |               |               |
 | - Score      |               |             |               |               |
 |    Total     |               |             |               |               |
