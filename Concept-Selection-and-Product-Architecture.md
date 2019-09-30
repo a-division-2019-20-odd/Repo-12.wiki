@@ -10,7 +10,7 @@
 ****
   | s.no | Objectives  | Weightage |
   |------|-------------|-----------|
-  |  01  | Automacity  |           |
+  |  01  | Automaticity  |           |
   |  02  | Userfriendly|           |
   |  03  | Portability |           |
   |  04  | Tight Wrap  |           |
@@ -20,7 +20,7 @@
 ****
 |  objectives  | Design idea 1 |Design idea 2| Design idea 3 | Design idea 4 |
 |--------------|---------------|-------------|---------------|---------------|
-| Automacity   |               |             |               |               |
+| Automaticity   |               |             |               |               |
 | User friendly|               |             |               |               |
 |Portability   |               |             |               |               |
 |Tight wrap    |               |             |               |               |
@@ -34,21 +34,21 @@ The Best Concept selected is ---------
 ****
 | Design idea No.      | Objectives   | Score given | Justifications| 
 |----------------------|--------------|-------------|---------------|
-|    1.                | Automacity   |             |               |
+|    1.                | Automaticity   |             |               |
 |                      | User friendly|             |               |
-|                      |  portability |             |               |
+|                      |  Portability |             |               |
 |                      | Tight wrap   |             |               |
-|     2.               | Automacity   |             |               |
+|     2.               | Automaticity   |             |               |
 |                      | User friendly|             |               |
-|                      |  portability |             |               |
+|                      |  Portability |             |               |
 |                      | Tight wrap   |             |               |
-|      3.              | Automacity   |             |               |
+|      3.              | Automaticity   |             |               |
 |                      | User friendly|             |               |
-|                      |  portability |             |               |
+|                      |  Portability |             |               |
 |                      | Tight wrap   |             |               |
-|       4.             | Automacity   |             |               |
+|       4.             | Automaticity   |             |               |
 |                      | User friendly|             |               |
-|                      |  portability |             |               |
+|                      |  Portability |             |               |
 |                      | Tight wrap   |             |               |
 |                      |              |             |               |
 
