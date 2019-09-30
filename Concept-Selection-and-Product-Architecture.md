@@ -10,10 +10,10 @@
 ****
   | s.no | Objectives  | Weightage |
   |------|-------------|-----------|
-  |  01  | Automaticity  |           |
-  |  02  | Userfriendly|           |
-  |  03  | Portability |           |
-  |  04  | Tight Wrap  |           |
+  |  01  | Automaticity|   6       |
+  |  02  | Userfriendly|     9     |
+  |  03  | Portability |     2     |
+  |  04  | Tight Wrap  |     4     |
 
 **PUGH chart**
 
