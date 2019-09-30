@@ -1,9 +1,9 @@
 **Below are the identified and prioritised Objectives**
 ****
- 1.Automacity
- 2.Use friendly
- 3.Portability
- 4.Tight wrap
+ 1. Automacity
+1.  Use friendly
+1.  Portability
+1.  Tight wrap
 
 **Assign weightage for the stated objectives**
     
