@@ -62,6 +62,7 @@ According to the scores given to the conceptual designs in pugh chart, Design 4 
 
 
 **Clustering of Subfunctions and Functions into sub system in glass box/functional tree**:
+![](IMG_20191003_000159_1.jpg)
 ****
 
 **Identified list of subsystems :**
