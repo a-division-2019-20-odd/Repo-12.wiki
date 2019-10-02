@@ -57,6 +57,7 @@ The Best Concept selected is Design idea 4
 ****
 According to the scores given to the conceptual designs in pugh chart, Design 4  is the most appropriate for chocolate wrapping.
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/IMG_20190930_100411.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/IMG_20190930_100421_1.jpg)
 
 
 **Clustering of Subfunctions and Functions into sub system in glass box/functional tree**:
