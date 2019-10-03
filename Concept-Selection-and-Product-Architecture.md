@@ -73,6 +73,10 @@ According to the scores given to the conceptual designs in pugh chart, Design 4 
 |   2. |   Processing      |
 |   3. | Completion Of Process|
 
+**Functional tree vs Component Hierarchy :**
+****
+
+
 **System Interaction Details**
 ****
 Interaction Details:
