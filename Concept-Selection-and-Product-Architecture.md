@@ -106,7 +106,9 @@ Subsystem 3
 |Data | yes|
 
 Material- The unwrapped chocolate which the user provides goes from system 1 to system 2, where it gets wrapped. 
+
 Energy- Electrical energy is provided to system 2 from system 1, part of which then gets converted into mechanical energy. 
+
 Data- Data from IR sensor to detect the chocolate is shared with system 2 after which the wrapping takes place. 
 
 **System Interaction Details**
