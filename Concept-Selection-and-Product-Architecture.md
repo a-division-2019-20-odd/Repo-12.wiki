@@ -61,9 +61,9 @@ According to the scores given to the conceptual designs in pugh chart, Design 4 
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/IMG_20190930_100429_1.jpg)
 
 
-**Clustering of Subfunctions and Functions into sub system in glass box/functional tree*:
-![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/IMG_20191003_000159_1.jpg)
+**Clustering of Subfunctions and Functions into sub system in glass box/functional tree**:
 ****
+![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/IMG_20191003_000159_1.jpg)
 
 **Identified list of subsystems :**
 ****
@@ -75,6 +75,10 @@ According to the scores given to the conceptual designs in pugh chart, Design 4 
 
 **Functional tree vs Component Hierarchy :**
 ****
+Subsystem 1:
+| Function | Components used |
+|----------|-----------------|
+|Sense the chocolate| I.R sensor|
 
 
 **System Interaction Details**
