@@ -76,9 +76,17 @@ According to the scores given to the conceptual designs in pugh chart, Design 4 
 **Functional tree vs Component Hierarchy :**
 ****
 Subsystem 1:
-| Function | Components used |
-|----------|-----------------|
-|Sense the chocolate| I.R sensor|
+
+|Function| Components used |
+|--------|-----------------|
+|Sense the chocolate|I.R sensor|
+|Accept the chocolate|conveyor belt,DC motor,screws|
+
+Subsystem 2
+
+|Function| Components used|
+|-------|-------|
+|wrapping the chocolate|rollers,conveyor belt,DC motor,battery,copper wire,cutting blade|
 
 
 **System Interaction Details**
