@@ -96,6 +96,9 @@ Subsystem 3
 |dispensing the chocolate|conveyor belt, DC motor|
 |alert the user|LED, IR sensor, wires|
 
+**System Interaction Details Table**
+****
+
 
 **System Interaction Details**
 ****
