@@ -65,19 +65,20 @@ Design a semi-automatic chocolate wrapping machine for small scale production wh
 |Energy supply|Solar energy converter ![](https://media5.picsearch.com/is?Vz677xkPbnm6ZkASqEO6DB-UfylAiFKXaJf4_Euhx2s&height=198)|Battery ![](https://media2.picsearch.com/is?rUkdu7uCz7pwuDzmq4m_VOv5XNpia08V8KmaZwKNJV4&height=341)|Electric supply ![](https://media3.picsearch.com/is?ll3qRy0SIla74nks7FMvhFxY7qJaaijx7bz0tXoumQk&height=227)|
 |Material for building machine|Wood ![](https://media3.picsearch.com/is?CyvXEOpUJOPRcXThhe4Dca1Fd91WZ1O_9nPd-RJGrzo&height=341)|Steel![]( https://media1.picsearch.com/is?v3TFQiAwTfymBp4f7DcvWwsbXs0Dm_qhtX8Cl8kVtyc&height=314)|Plastic ![](https://media1.picsearch.com/is?XYNX_414dsNG6X72NbTA3WZI0VuY4WC4oZARPKzQK8o&height=197)|      |
 
-**Design 1:**
+**### Design 1:**
 
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/IMG_20190930_100335.jpg)
 
-**Design 2:**
+**### Design 2:**
 
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/IMG_20190930_100346.jpg)
 
-**Design 3:**
+**### Design 3:**
 
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/WhatsApp%20Image%202019-10-04%20at%2011.42.59%20AM%20(1).jpeg)
 
-**Design 4:**
+**### Design 4:**
+
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/IMG_20190930_100411.jpg)
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/IMG_20190930_100421_1.jpg)
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/IMG_20190930_100429_1.jpg)
