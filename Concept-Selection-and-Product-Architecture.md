@@ -86,7 +86,7 @@ Subsystem 2
 
 |Function| Components used|
 |-------|-------|
-|wrapping the chocolate|rollers,conveyor belt,DC motor,battery,copper wire,cutting blade|
+|wrapping the chocolate|rollers,conveyor belt,DC motor,battery,nichrome wire,cutting blade|
 |collection of wrapped chocolate|container/bucket|
 
 Subsystem 3
