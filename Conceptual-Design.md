@@ -73,6 +73,10 @@ Design a semi-automatic chocolate wrapping machine for small scale production wh
 
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/IMG_20190930_100346.jpg)
 
+**Design 3:**
+
+![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/IMG_20190930_100319.jpg)
+
 **Design 4:**
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/IMG_20190930_100411.jpg)
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/IMG_20190930_100421_1.jpg)
