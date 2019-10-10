@@ -65,7 +65,7 @@ Design a semi-automatic chocolate wrapping machine for small scale production wh
 |Energy supply|Solar energy converter ![](https://media5.picsearch.com/is?Vz677xkPbnm6ZkASqEO6DB-UfylAiFKXaJf4_Euhx2s&height=198)|Battery ![](https://media2.picsearch.com/is?rUkdu7uCz7pwuDzmq4m_VOv5XNpia08V8KmaZwKNJV4&height=341)|Electric supply ![](https://media3.picsearch.com/is?ll3qRy0SIla74nks7FMvhFxY7qJaaijx7bz0tXoumQk&height=227)|
 |Material for building machine|Wood ![](https://media3.picsearch.com/is?CyvXEOpUJOPRcXThhe4Dca1Fd91WZ1O_9nPd-RJGrzo&height=341)|Steel![]( https://media1.picsearch.com/is?v3TFQiAwTfymBp4f7DcvWwsbXs0Dm_qhtX8Cl8kVtyc&height=314)|Plastic ![](https://media1.picsearch.com/is?XYNX_414dsNG6X72NbTA3WZI0VuY4WC4oZARPKzQK8o&height=197)|      |
 |material shortage indication|buzzer  ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/411Aop-PPjL._SX342_.jpg)  |    sound    | vibration   |             |
-|  Sealing Method    |  Heat sealing  ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/61H2GYen2aL._SX466_.jpg)     |Glue ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/sakrete-adhesives-fortifiers-60200361-64_1000.jpg)  |Twisting   |       |
+|  Sealing Method    |  Heat sealing  ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/61H2GYen2aL._SX466_.jpg)     |Glue ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/sakrete-adhesives-fortifiers-60200361-64_1000.jpg)  |Twisting ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/7IST-double-twist-wrapping-machine-4-1000x853.jpg)  |       |
 
 **Design 1:**
 
