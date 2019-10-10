@@ -117,19 +117,7 @@ Subsystem 3
 |Energy| no|yes |
 |Data | no|no |
 
-Material- The unwrapped chocolate which the user provides goes from subsystem 1 to subsystem 2, where it gets wrapped. 
-
-Energy- Electrical energy is provided to subsystem 2 from subsystem 1, part of which then gets converted into mechanical energy. 
-
-Data- Data from IR sensor to detect the chocolate is shared with subsystem 2 after which the wrapping takes place. 
-
-Material- The wrapped chocolate is further sent to subsystem 3 from subsystem 2 for dispensing. 
-
-Energy- Electrical energy is provided to the subsystem 3 for running of the DC motors. 
-
-Data- No data sharing takes place between subsystem 2 and 3.
-
-**System Interaction Details**
+ **System Interaction Details**
 ****
 Interaction Details:
 
@@ -140,4 +128,5 @@ Interaction Details:
       Energy interactions are taking place between one subsystem and the other. Electrical energy which enters is converted into mechanical energy in the second subsystem and in third subsystem electrical energy is converted into light energy to alert the user.
 
 3.Data interaction-
-        Data is shared between the subsystems for the proper working of the constituent parts of the system and for the work to happen in a synced manner.
+        Data is shared between the subsystems for the proper working of the constituent parts of the system and for the work to happen in a synced manner.Data from IR sensor to detect the chocolate is shared with subsystem 2 after which the wrapping takes place. No data sharing takes place between subsystem 2 and 3.
+
