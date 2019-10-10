@@ -99,23 +99,29 @@ Subsystem 3
 **System Interaction Details Table**
 ****
 
-|Interaction Type| Interaction between System 1 and 2|
-|-----|-----|
-|Material| yes |
-|Energy| yes|
-|Data | yes|
+|S1| S2| S3 |
+|-----|-----|-----|
+|Material| yes |No |
+|Energy| yes|No |
+|Data | yes|No |
+
+|S2| S1| S3 |
+|-----|-----|-----|
+|Material| yes |yes |
+|Energy| yes|yes |
+|Data | yes|No |
+
+|S3| S1| S2 |
+|-----|-----|-----|
+|Material| no |yes |
+|Energy| no|yes |
+|Data | no|no |
 
 Material- The unwrapped chocolate which the user provides goes from subsystem 1 to subsystem 2, where it gets wrapped. 
 
 Energy- Electrical energy is provided to subsystem 2 from subsystem 1, part of which then gets converted into mechanical energy. 
 
 Data- Data from IR sensor to detect the chocolate is shared with subsystem 2 after which the wrapping takes place. 
-
-|Interaction type| Interaction between subsystem 2 and 3|
-|------|-------|
-|Material| yes |
-|Energy| yes |
-|Data| no |
 
 Material- The wrapped chocolate is further sent to subsystem 3 from subsystem 2 for dispensing. 
 
