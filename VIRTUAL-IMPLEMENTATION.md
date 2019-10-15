@@ -12,4 +12,5 @@
 
 ***
 |Sl No.|Part Name|Material with which the part is made|Description about part|Quantity required|Fabrication process if needed|
+|--|--|--|--|--|--|
 |1||||||
