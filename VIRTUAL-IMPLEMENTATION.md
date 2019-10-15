@@ -4,7 +4,7 @@
 # Flowchart:
 
 
-#Circuit Diagram:
+# Circuit Diagram:
 
 
-#Bill of materials:
+# Bill of materials:
