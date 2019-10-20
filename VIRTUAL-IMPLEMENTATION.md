@@ -1,5 +1,5 @@
 # 3D Model of the Sub-system 1:
-
+[click here for 3d model](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/projAssembly1.iam)
 
 # Flowchart:
 
