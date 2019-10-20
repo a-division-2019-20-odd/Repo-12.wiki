@@ -2,7 +2,7 @@
 [click here for 3d model](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/projAssembly1.iam)
 
 # Flowchart:
-
+![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/flowchart.JPG)
 
 # Circuit Diagram:
 
@@ -21,4 +21,4 @@
 |6.|SCREWS|-|M4(100MM)|11|-|-|
 |7.|NUTS|-|8MM|26|-|-|
 |8.|WASHERS|-|8MM|26|-|-|
-|9.|ACRYLIC SHEET|-|HARD AND STRONG||BENDING|-|
+|9.|ACRYLIC SHEET|-|4MM THICKNESS|15*5 INCH|BENDING AND CUTTING|-|
