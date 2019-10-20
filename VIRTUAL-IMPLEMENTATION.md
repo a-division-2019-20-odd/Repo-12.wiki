@@ -5,7 +5,7 @@
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/flowchart.JPG)
 
 ### CIRCUIT DIAGRAM:
-
+![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/circuit%20dia.JPG)
 
 ### BILL OF MATERIALS:
 
