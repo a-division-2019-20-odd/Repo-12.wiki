@@ -26,7 +26,7 @@
 ## 3D Model Of Sub-System 2:
 
 ## Flowchart:
-
+![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/FLOWCHARTSAMARTH.JPG)
 ## Circuit Diagram:
 
 ## BILL OF MATERIAL:
