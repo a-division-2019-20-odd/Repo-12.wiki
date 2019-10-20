@@ -1,4 +1,4 @@
-# 3D Model of the Sub-system:
+# 3D Model of the Sub-system 1:
 
 
 # Flowchart:
@@ -11,6 +11,14 @@
 
 
 ***
-|Sl No.|Part Name|Material with which the part is made|Description about part|Quantity required|Fabrication process if needed|
-|--|--|--|--|--|--|
-|1||||||
+|S.I.no|PART NAME|MATERIAL WITH WHICH THE PART IS MADE|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|COST|
+|--|--|--|--|--|--|--|
+|1.|CONVEYOR BELT|RUBBER SHEET|30 INCH IN LENGTH AND 2 INCH IN WIDTH |1|CUTTING AND BENDING|500|
+|2.|DC MOTOR|-| |1|-|150|
+|3.|IR SENSOR|-|-|1|-|50|
+|4.|MICRO CONTROLLER|ARDUINO MEGA|AT2560|1|-|1000|
+|5.|RELAY MODULE|-|-|1|-|120|
+|6.|SCREWS|-|M4(100MM)|11|-|-|
+|7.|NUTS|-|8MM|26|-|-|
+|8.|WASHERS|-|8MM|26|-|-|
+|9.|ACRYLIC SHEET|-|HARD AND STRONG||BENDING|-|
