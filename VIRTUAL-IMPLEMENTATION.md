@@ -23,11 +23,24 @@
 |8.|WASHERS|-|8MM|26|-|-|
 |9.|ACRYLIC SHEET|-|4MM THICKNESS|15*5 INCH|BENDING AND CUTTING|-|
 
-## 3D Model Of Sub-System 2:
+### 3D Model Of Sub-System 2:
 
-## Flowchart:
+### Flowchart:
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/FLOWCHARTSAMARTH.JPG)
-## Circuit Diagram:
+### Circuit Diagram:
+
+### Bill Of Materials:
+
+|S.I.no|PART NAME|MATERIAL WITH WHICH THE PART IS MADE|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|COST|
+|--|--|--|--|--|--|--|
+|1.|CONVEYOR BELT|RUBBER SHEET|30 INCH IN LENGTH AND 2 INCH IN WIDTH |2|CUTTING AND BENDING|500|
+|2.|DC MOTOR|-| |4|-|600|
+|3.|ALUMINIUM PATTI|-|2*2INCH|2|-| |
+|4.|ALUMINIUM WIRE|||2|-||
+|5.|SEALER|WOOD| 7 *2 *0.6INCH |1|-| |
+|6.|BATTERY|-| |2|-|-|
+
+
 
 ### BILL OF MATERIAL FOR SUB-SYSTEM 3
 
