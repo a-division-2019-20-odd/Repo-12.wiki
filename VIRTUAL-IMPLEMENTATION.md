@@ -61,8 +61,13 @@
 |6.|BATTERY|-| |2|-|-|
 
 
+### 3D Model of Sub-System 4:
 
-### BILL OF MATERIAL FOR SUB-SYSTEM 3
+### Flowchart:
+
+### Circuit Diagram:
+
+### Bill of Materials:
 
 ***
 |S.I.no|PART NAME|MATERIAL WITH WHICH THE PART IS MADE|DESCRIPTION|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|COST|
