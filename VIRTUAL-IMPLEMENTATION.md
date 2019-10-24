@@ -33,15 +33,15 @@
 ### Bill of Materials:
 
 ***
-|Sl.No|Part Name|Material Used|Description about Part|Quantity Required|
-|----|-----|----|---|----|
-|1|Conveyer belt|  |2 inch in breadth and 30 inch in length|1|
-|2|Rollers|Fibre|Radius is 1|3|
-|3|Sealer|Wood|Consist of aluminium wire(10cm length).12*2*7cm|1|
-|4|Battery| -- |9V|1|
-|5|Body|Acrylic|Thickness 1mm. 10*0.5*9cm|2|
-|6|Nuts and Bolts| -- |60mm| 6|
-|7|Dc motor|--|--|2|
+|Sl.No|Part Name|Material Used|Description about Part|Quantity Required|Cost|
+|----|-----|----|---|----|--|
+|1|Conveyer belt|  |2 inch in breadth and 30 inch in length|1|500|
+|2|Rollers|Fibre|Radius is 1|3|50|
+|3|Sealer|Wood|Consist of aluminium wire(10cm length).12*2*7cm|1|50|
+|4|Battery| -- |9V|1|25|
+|5|Body|Acrylic|Thickness 1mm. 10*0.5*9cm|2||
+|6|Nuts and Bolts| -- |60mm| 6||
+|7|Dc motor|--|--|2|150|
 
 ## 3D Model Of Sub-System 3:
 
@@ -75,6 +75,6 @@
 |1.|CONVEYOR BELT|RUBBER SHEET|30in IN LENGTH AND 2in IN WIDTH|1|CUTTING AND DESPENCING|500|
 |2.|DC MOTOR|-|-|1|-|150|
 |3.|RELAY MODULE|-|-|1|-|120|
-|4.|IR SENSOR|-|-|1|TO SENSE THE COLLECTED CHOCOLATE|45|
+|4.|IR SENSOR|-|-|1|TO SENSE THE COLLECTED CHOCOLATE|50|
 |5.|LED LIGHT|-|-|1|TO ALERT THE COMPLETION OF PROCESS|50|
 |6.|BIN|PLASTIC|-|1|TO STORE WRAPPED CHOCOLATE|45|
