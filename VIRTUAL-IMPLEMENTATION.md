@@ -30,6 +30,19 @@
 ### Circuit Diagram:
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/circuit%20diagram.JPG)
 
+### Bill of Materials:
+
+***
+|Sl.No|Part Name|Material Used|Description about Part|Quantity Required|
+|----|-----|----|---|----|
+|1|Conveyer belt|  |2 inch in breadth and 30 inch in length|1|
+|2|Rollers|Fibre|Radius is 1|3|
+|3|Sealer|Wood|Consist of aluminium wire(10cm length).12*2*7cm|1|
+|4|Battery| -- |9V|1|
+|5|Body|Acrylic|Thickness 1mm. 10*0.5*9cm|2|
+|6|Nuts and Bolts| -- |60mm| 6|
+|7|Dc motor|--|--|2|
+
 ### 3D Model Of Sub-System 3:
 
 ### Flowchart:
