@@ -36,7 +36,7 @@
 |Sl.No|Part Name|Material Used|Description about Part|Quantity Required|Cost|
 |----|-----|----|---|----|--|
 |1|Conveyer belt|  |2 inch in breadth and 30 inch in length|1|500|
-|2|Rollers|Fibre|Radius is 1|3|50|
+|2|Rollers|Fibre|Radius is 1 inch|3|50|
 |3|Sealer|Wood|Consist of aluminium wire(10cm length).12*2*7cm|1|50|
 |4|Battery| -- |9V|1|25|
 |5|Body|Acrylic|Thickness 1mm. 10*0.5*9cm|2||
