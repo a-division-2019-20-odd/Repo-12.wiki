@@ -26,6 +26,13 @@
 ### 3D Model Of Sub-System 2:
 
 ### Flowchart:
+
+### Circuit Diagram:
+![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/circuit%20diagram.JPG)
+
+### 3D Model Of Sub-System 3:
+
+### Flowchart:
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/FLOWCHARTSAMARTH.JPG)
 ### Circuit Diagram:
 
