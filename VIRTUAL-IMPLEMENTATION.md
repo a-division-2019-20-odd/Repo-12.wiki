@@ -35,7 +35,7 @@
 ### Flowchart:
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/FLOWCHARTSAMARTH.JPG)
 ### Circuit Diagram:
-
+![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/Samarth%20circuit%20diagram.PNG)
 ### Bill Of Materials:
 
 |S.I.no|PART NAME|MATERIAL WITH WHICH THE PART IS MADE|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|COST|
