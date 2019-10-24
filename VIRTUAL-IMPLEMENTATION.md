@@ -1,4 +1,4 @@
-### 3D MODEL OF SUB-SYSTEM 1:
+## 3D MODEL OF SUB-SYSTEM 1:
 [click here for 3d model](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/projAssembly1.iam)
 
 ### FLOWCHART:
@@ -23,7 +23,7 @@
 |8.|WASHERS|-|8MM|26|-|-|
 |9.|ACRYLIC SHEET|-|4MM THICKNESS|15*5 INCH|BENDING AND CUTTING|-|
 
-### 3D Model Of Sub-System 2:
+## 3D Model Of Sub-System 2:
 
 ### Flowchart:
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/Sudhakar's%20Flowchart.png)
@@ -43,7 +43,7 @@
 |6|Nuts and Bolts| -- |60mm| 6|
 |7|Dc motor|--|--|2|
 
-### 3D Model Of Sub-System 3:
+## 3D Model Of Sub-System 3:
 
 ### Flowchart:
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/FLOWCHARTSAMARTH.JPG)
@@ -61,10 +61,10 @@
 |6.|BATTERY|-| |2|-|-|
 
 
-### 3D Model of Sub-System 4:
+## 3D Model of Sub-System 4:
 
 ### Flowchart:
-
+![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/Gowri's%20flowchart.PNG)
 ### Circuit Diagram:
 
 ### Bill of Materials:
