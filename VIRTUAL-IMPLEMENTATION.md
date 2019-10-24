@@ -66,7 +66,7 @@
 ### Flowchart:
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/Gowri's%20flowchart.PNG)
 ### Circuit Diagram:
-
+![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/Gowri's%20circuit%20diagram%20(1).PNG)
 ### Bill of Materials:
 
 ***
