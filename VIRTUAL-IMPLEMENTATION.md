@@ -85,6 +85,7 @@
 
 ## ASSEMBLED 3D MODEL:
 
+[assembled 3d model](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/fullassemblygroup12.iam)
  
 ### TOTAL BILL OF MATERIALS:
 
