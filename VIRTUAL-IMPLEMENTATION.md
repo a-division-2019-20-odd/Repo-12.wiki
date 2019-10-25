@@ -46,6 +46,8 @@
 
 ## 3D Model Of Sub-System 3:
 
+[3d model of subsystem 3](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/samarthassembly.iam)
+
 ### Flowchart:
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/FLOWCHARTSAMARTH.JPG)
 ### Circuit Diagram:
