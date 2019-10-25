@@ -67,6 +67,8 @@
 
 ## 3D Model of Sub-System 4:
 
+[3d model of subsystem 4](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/gowriassembly.iam)
+
 ### Flowchart:
 ![](https://github.com/a-division-2019-20-odd/Repo-12/blob/master/Capture.JPG)
 
