@@ -16,7 +16,7 @@
 * Aluminium square hollow tubes cutting.
 * Foam sheet cutting.
 * Wooden plank for press mechanism.
-
+* Base to hold dc motor
 
 # Sprint 3:
 
@@ -25,4 +25,5 @@
 ### Fabrication Part:
 * Nichrome wire straightening.
 * Wooden plank for press mechanism.
+* Wooden base for holding dc motor.
 
